@@ -17,6 +17,9 @@ Each stage runs a fresh generation: one small user decision → the AI streams i
 
 ## Highlights
 
+- **Live demo:** https://shivani123b.github.io/helix-demo/
+- **Demo video:** [![Helix AI Live demo](https://img.youtube.com/vi/KVJVnp17Bz4/0.jpg)](https://youtu.be/KVJVnp17Bz4)
+
 - **Local LLM** — Qwen 3.5 (2B or 0.8B) runs entirely in the browser via WebGPU. No backend, no API keys, nothing leaves the tab.
 - **Visible thinking** — the model's reasoning trace streams into a collapsible block so the process itself becomes part of the demo.
 - **Multimodal moment** — the vision model literally looks at an industry photo and produces a structured analysis.

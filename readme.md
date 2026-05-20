@@ -34,16 +34,6 @@ Each stage runs a fresh generation: one small user decision → the AI streams i
 - Plain CSS, no framework
 - Single self-contained HTML for distribution (assets and scripts inlined)
 
-## Run it
-
-Open `Helix AI Live (standalone).html` in a modern Chromium-based browser (Chrome 113+ / Edge 113+) on a machine with WebGPU support. First run downloads the model; subsequent runs are offline.
-
-- Live demo: https://shivani123b.github.io/helix-demo/
-
-### Demo video
-
-[![Helix AI Live demo](https://img.youtube.com/vi/KVJVnp17Bz4/0.jpg)](https://youtu.be/KVJVnp17Bz4)
-
 ## Project layout
 
 - `Helix AI Live.html` — entry HTML (loads the split sources)
